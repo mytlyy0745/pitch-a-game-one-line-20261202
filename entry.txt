@@ -1,0 +1,1 @@
+PAPER TRAIL: a detective game where every clue is a receipt — solve the murder by auditing a dead man's grocery list.

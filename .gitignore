@@ -1,0 +1,5 @@
+# Build-only artifacts, not part of the entry.
+kit/
+kit.zip
+kit2.bin
+STATUS.md
